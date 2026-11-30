@@ -1,0 +1,74 @@
+﻿[
+  {
+    "id": 0,
+    "name": "Reserva de auto compacto",
+    "description": "Reserva un auto compacto por ocho horas para traslados en la ciudad.",
+    "duration": 480,
+    "price": 45000,
+    "category": "alquiler",
+    "available": true
+  },
+  {
+    "id": 1,
+    "name": "Reserva de SUV",
+    "description": "Reserva una SUV por 24 horas para un viaje familiar.",
+    "duration": 1440,
+    "price": 90000,
+    "category": "alquiler",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Turno para retirar un auto alquilado",
+    "description": "Presenta tu documentación y recibe el vehículo reservado.",
+    "duration": 30,
+    "price": 0,
+    "category": "alquiler",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Turno para tasar tu auto",
+    "description": "Trae tu auto usado para que la concesionaria lo revise y te haga una oferta de compra.",
+    "duration": 45,
+    "price": 0,
+    "category": "compra",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Turno para cerrar la compra de tu usado",
+    "description": "Si aceptaste la oferta de la concesionaria, agenda una visita para revisar los papeles y coordinar la entrega.",
+    "duration": 60,
+    "price": 0,
+    "category": "compra",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Turno para una prueba de manejo",
+    "description": "Agenda una prueba de manejo del auto que querés comprar.",
+    "duration": 30,
+    "price": 0,
+    "category": "venta",
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "Reserva de auto usado en venta",
+    "description": "Reserva por 48 horas el usado que elegiste mientras coordinás la compra.",
+    "duration": 2880,
+    "price": 50000,
+    "category": "venta",
+    "available": false
+  },
+  {
+    "id": 7,
+    "name": "Turno para retirar tu auto comprado",
+    "description": "Coordina la entrega de las llaves y la documentación del auto que compraste.",
+    "duration": 45,
+    "price": 0,
+    "category": "venta",
+    "available": true
+  }
+]
